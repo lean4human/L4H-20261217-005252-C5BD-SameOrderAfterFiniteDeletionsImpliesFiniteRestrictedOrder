@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005252-C5BD-SameOrderAfterFiniteDeletionsImpliesFiniteRestrictedOrder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "360237971853418740f3c0c23bec43bdec66665de3d5683fc381bb25e2fb06c3",
+      "source": {
+        "revision": "58ce3df59e9402b1580e281743040672e29fe00f",
+        "path": "README.md",
+        "sha256": "353ee96a61b7a403b727e9507342102d3c6eb02117a84e3b2b1c12024c5eecd3",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Printed page 206 (PDF page 4), concluding remarks, item 3(iv), first question.",
+        "prior_credit": "Daniel Veljjanoski proved the implication under positive lower density, even with the weaker hypothesis that all finite deletions are bases."
+      },
+      "reading": {
+        "en": {
+          "statement": "Suppose there is a single $h\\in\\mathbb N$ such that $\\operatorname{ord}(A\\setminus F)=h$ for every finite set $F\\subseteq\\mathbb N$, including the empty set. Must $A$ have finite restricted order?",
+          "title": "Does the same ordinary order after every finite deletion imply finite restricted order?",
+          "value": "This tests whether ordinary representations of a fixed order after every finite deletion ensure that sufficiently large integers have bounded-length distinct representations from the original basis."
+        },
+        "zh": {
+          "statement": "假设存在同一个 $h\\in\\mathbb N$，使得对每个有限集合 $F\\subseteq\\mathbb N$（包括空集），都有 $\\operatorname{ord}(A\\setminus F)=h$。那么 $A$ 是否一定具有有限限制阶？",
+          "title": "任意有限删除后普通阶相同能否推出有限限制阶？",
+          "value": "这个问题考察，若任意有限删除都保留同一个普通阶，原加法基是否能用有统一长度上界的互异加数表示每个充分大的整数。"
+        }
+      }
+    }
+  }
 }
